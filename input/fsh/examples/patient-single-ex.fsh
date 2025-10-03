@@ -39,13 +39,6 @@ Description: "Juan Dela Cruz is a male patient born on 1 January 1980, residing 
 * address.extension[+].url = "urn://example.com/ph-core/fhir/StructureDefinition/city-municipality"
 * address.extension[=].valueCoding = PSGC#1380100000 "City of Caloocan"
 
-* address.extension.url = "urn://example.com/ph-core/fhir/StructureDefinition/region"
-* address.extension.valueCoding = PSGC#0102800000  "Ilocos Norte"
-* address.extension[+].url = "urn://example.com/ph-core/fhir/StructureDefinition/region"
-* address.extension[=].valueCoding = PSGC#0102900000  "Ilocos Sur"
-* address.extension[+].url = "urn://example.com/ph-core/fhir/StructureDefinition/region"
-* address.extension[=].valueCoding = PSGC#0103300000  "La Union"
-
 * address.extension[+].url = "urn://example.com/ph-core/fhir/StructureDefinition/province"
 * address.extension[=].valueCoding = PSGC#0402100000  "Cavite"
 * address.extension[+].url = "urn://example.com/ph-core/fhir/StructureDefinition/province"
@@ -58,3 +51,5 @@ Description: "Juan Dela Cruz is a male patient born on 1 January 1980, residing 
 * address.extension[=].valueCoding = PSGC#0402100000  "Cavite"
 * address.extension[+].url = "urn://example.com/ph-core/fhir/StructureDefinition/province"
 * address.extension[=].valueCoding = PSGC#1705100000  "Occidental Mindoro"
+* text.status = #generated
+* text.div = "<div xmlns='http://www.w3.org/1999/xhtml'>Juan Dela Cruz is a male patient born on 1 January 1980, residing in Manila, NCR, Philippines.</div>"
